@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Vazirmatn } from "next/font/google";
 import Nav from "@/src/components/Nav";
 import "./globals.css";
 
-const vazir = Vazirmatn({ variable: "--font-vazir", subsets: ["arabic", "latin"] });
+const vazir = Vazirmatn({
+  variable: "--font-vazir",
+  subsets: ["arabic", "latin"],
+});
 
 export const metadata: Metadata = {
   title: { default: "نام شرکت", template: "%s | نام شرکت" },
@@ -15,8 +19,21 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="fa" dir="rtl" className={`${vazir.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         <Nav />
-        <main className="mx-auto w-full max-w-4xl flex-1 px-5 py-12">{children}</main>
-        <footer className="border-t border-line px-5 py-6 text-center text-sm">نام شرکت</footer>
+
+        <main className="mx-auto w-full max-w-4xl flex-1 px-5 py-12">
+          {children}
+        </main>
+
+        <footer className="border-t border-line px-5 py-6 text-center text-sm">
+          نام شرکت
+        </footer>
+
+        <Script
+          src="http://localhost:4173/loader.js"
+          strategy="afterInteractive"
+          data-site-id="site_8l8w75s0kbnmwhc896"
+          data-api-base="http://localhost:4000"
+        />
       </body>
     </html>
   );
