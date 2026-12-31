@@ -16,7 +16,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="fa" dir="rtl" className={`${vazir.variable} h-full antialiased`}>
+    <html
+      lang="fa"
+      dir="rtl"
+      className={`${vazir.variable} h-full antialiased`}
+    >
       <body className="min-h-full flex flex-col">
         <Nav />
 
@@ -28,7 +32,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           نام شرکت
         </footer>
 
-       <script async src="http://localhost:4173/loader.js" data-site-id="site_yxq09myu0u8n4wk38n" data-api-base="http://localhost:4000"></script>
+        <script
+          async
+          src="http://localhost:4173/loader.js"
+          data-site-id="site_rwyjn4zjf4yl95haty"
+          data-api-base="http://localhost:4000"
+        ></script>
       </body>
     </html>
   );
