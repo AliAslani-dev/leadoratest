@@ -35,7 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script
           async
           src="http://localhost:4173/loader.js"
-          data-site-id="site_rwyjn4zjf4yl95haty"
+          data-site-id="site_9e1hkaf53y5x9lvz93"
           data-api-base="http://localhost:4000"
         ></script>
       </body>
